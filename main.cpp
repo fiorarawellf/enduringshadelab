@@ -39,18 +39,36 @@ void fibonacci_step() {
     (void)f1;
 }
 
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
 extern "C" int serene_ripple();
-extern "C" void prime_kite();
-extern "C" void radiant_prism();
-extern "C" void swift_thorn();
+extern "C" void radiant_summit();
+extern "C" void ivory_ripple();
+extern "C" void eager_marble();
+extern "C" void quiet_signal();
 
 int main() {
     fibonacci_sum();
     count_zeros();
     count_spaces();
     fibonacci_step();
-    prime_kite();
-    radiant_prism();
-    swift_thorn();
+    cube_value();
+    sum_odds();
+    radiant_summit();
+    ivory_ripple();
+    eager_marble();
+    quiet_signal();
     return serene_ripple();
 }
